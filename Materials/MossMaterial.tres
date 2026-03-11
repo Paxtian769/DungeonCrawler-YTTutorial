@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d3g8p0fqgh2lc"]
+
+[ext_resource type="Texture2D" uid="uid://ch1gqx0r8el5i" path="res://Materials/mossy_rock_diff_4k.jpg" id="1_jqlnc"]
+
+[resource]
+albedo_texture = ExtResource("1_jqlnc")

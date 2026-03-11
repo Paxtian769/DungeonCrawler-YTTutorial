@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://6i2qga7v0y0o"]
+
+[ext_resource type="Texture2D" uid="uid://my2rqrgxbb8s" path="res://Materials/medieval_red_brick_diff_4k.jpg" id="1_7aknc"]
+
+[resource]
+albedo_texture = ExtResource("1_7aknc")
